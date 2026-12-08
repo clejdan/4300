@@ -2,3 +2,9 @@
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
+
+# Course project raw data
+Course_Project/data/
+Course_Project/T_ONTIME_REPORTING*.csv
+Course_Project/archive/raw_downloads/*.csv
+~$*

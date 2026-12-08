@@ -1,0 +1,5 @@
+FL_DATE,OP_UNIQUE_CARRIER,ORIGIN,DEST,DEP_HOUR,DISTANCE,P_LR,P_NN,Actual,case
+2025-03-06,B6,EWR,PBI,15,1023.0,0.756,0.851,late,NN: most confident correct late flight
+2025-03-13,B6,EWR,PBI,15,1023.0,0.756,0.851,on time,NN: most confident false alarm
+2025-03-22,WN,HNL,OGG,6,100.0,0.138,0.08,late,NN: most confident miss
+2025-03-04,OO,SGU,DEN,5,517.0,0.247,0.534,late,"Largest disagreement, NN says late, LR says on time, flight was late"
