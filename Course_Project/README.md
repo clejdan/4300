@@ -9,27 +9,20 @@ compared with rolling-origin (train on earlier months, test on a later month) ev
 
 ## Setup
 Python 3.10+ (developed and tested on Python 3.13.12 with PyTorch 2.13.0, scikit-learn 1.9.0 and pandas 3.0.3).
-
-```
 pip install -r requirements.txt
-```
 
 ## Data
 Raw data is not committed (large). Download it from the Bureau of Transportation Statistics:
 
 1. Go to https://www.transtats.bts.gov/Fields.asp?gnoyr_VQ=FGJ ("On-Time: Reporting Carrier On-Time Performance (1987-present)") and click **Download**.
 2. Set Filter Year = 2025 and Filter Period = one month. Check only these 15 fields:
-   `YEAR, MONTH, DAY_OF_MONTH, DAY_OF_WEEK, FL_DATE, OP_UNIQUE_CARRIER, ORIGIN, DEST, CRS_DEP_TIME, CRS_ARR_TIME, ARR_DEL15, CANCELLED, DIVERTED, CRS_ELAPSED_TIME, DISTANCE`
+   YEAR, MONTH, DAY_OF_MONTH, DAY_OF_WEEK, FL_DATE, OP_UNIQUE_CARRIER, ORIGIN, DEST, CRS_DEP_TIME, CRS_ARR_TIME, ARR_DEL15, CANCELLED, DIVERTED, CRS_ELAPSED_TIME, DISTANCE
    (uncheck the extra airport/market ID boxes that Origin and Dest turn on).
 3. Download, unzip, and save the CSV as `data/T_ONTIME_2025_MM.csv` (e.g. `T_ONTIME_2025_01.csv`).
 4. Repeat for each month. The notebook uses every month it finds in `data/` (at least 3 are needed).
 
-## Run
-```
-jupyter notebook final_project.ipynb     # or: jupyter nbconvert --to notebook --execute --inplace final_project.ipynb
-```
 Run all cells top to bottom. Paths are relative to this folder. Seeds are fixed (`SEED = 42`, `SEEDS = [0, 1, 2]`).
-Outputs: `figures/*.png` (report figures) and `results/*.csv` (tables).
+Outputs: figures/*.png (report figures) and results/*.csv (tables).
 
 ## Files
 - `final_project.ipynb`: full analysis (data, EDA, models, tuning, evaluation, cases of interest)
